@@ -1,0 +1,38 @@
+backend:
+  name: git-gateway
+  branch: feature/nuvola-cms
+
+site_url: /
+display_url: /
+logo_url: /nuvola-logo.png
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: "fr"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "site_content"
+    label: "Contenu du site"
+    files:
+      - name: "homepage"
+        label: "Page d’accueil"
+        file: "content/homepage.json"
+        format: "json"
+        fields:
+          - { label: "Titre principal (FR)", name: "hero_title_fr", widget: "string" }
+          - { label: "Texte d’introduction (FR)", name: "hero_text_fr", widget: "text" }
+          - { label: "Titre principal (EN)", name: "hero_title_en", widget: "string" }
+          - { label: "Texte d’introduction (EN)", name: "hero_text_en", widget: "text" }
+          - { label: "Image principale", name: "hero_image", widget: "image", required: false }
+      - name: "contact"
+        label: "Coordonnées et réseaux"
+        file: "content/contact.json"
+        format: "json"
+        fields:
+          - { label: "Adresse", name: "address", widget: "string" }
+          - { label: "Téléphone", name: "phone", widget: "string", required: false }
+          - { label: "Instagram", name: "instagram", widget: "string" }
+          - { label: "Lien de commande", name: "order_url", widget: "string" }
