@@ -1,0 +1,1 @@
+[build]\n  command = "python3 scripts/prepare_site.py"\n  publish = "."\n
